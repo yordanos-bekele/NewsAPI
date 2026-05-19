@@ -1,0 +1,38 @@
+# Spring Boot
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build
+target/
+build/
+.gradle/
+
+# Dependencies
+.classpath
+.project
+.settings/
+
+# Environment
+.env
+.env.local
+application-local.yaml
+application-dev.yaml
+application-prod.yaml
+
+# Logs
+logs/
+*.log
+
+# Maven
+.m2/
